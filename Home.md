@@ -1,6 +1,6 @@
-Welcome to the TW5-TiddlyMap wiki!
+# Welcome to the TW5-TiddlyMap wiki!
 
-Showcases:
+## Showcases:
 
 * MedNotes
 * XSCALE – 3rd Generation Agile
